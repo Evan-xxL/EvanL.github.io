@@ -4,539 +4,525 @@
   {
    "symbol": "SPY",
    "name": "S&P 500",
-   "price": 727.39,
-   "change": 8.25,
-   "pct": 1.15,
-   "open": 716.97,
-   "high": 728.45,
-   "low": 714.69,
-   "prev_close": 719.14
+   "price": 731.48,
+   "change": 4.09,
+   "pct": 0.56,
+   "open": 731.34,
+   "high": 733.445,
+   "low": 728.35,
+   "prev_close": 727.39
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
-   "price": 677.9,
-   "change": 10.51,
-   "pct": 1.57,
-   "open": 664.875,
-   "high": 678,
-   "low": 663.33,
-   "prev_close": 667.39
+   "price": 677.99,
+   "change": 0.09,
+   "pct": 0.01,
+   "open": 679.905,
+   "high": 681.6039,
+   "low": 672.93,
+   "prev_close": 677.9
   },
   {
    "symbol": "DIA",
    "name": "Dow 30",
-   "price": 495.34,
-   "change": 5.11,
-   "pct": 1.04,
-   "open": 489.81,
-   "high": 497.79,
-   "low": 489.37,
-   "prev_close": 490.23
+   "price": 497.38,
+   "change": 2.04,
+   "pct": 0.41,
+   "open": 496.62,
+   "high": 498.572,
+   "low": 495.8,
+   "prev_close": 495.34
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
-   "price": 266.81,
-   "change": 1.89,
-   "pct": 0.71,
-   "open": 264.36,
-   "high": 268.25,
-   "low": 263.77,
-   "prev_close": 264.92
+   "price": 267.59,
+   "change": 0.78,
+   "pct": 0.29,
+   "open": 267.465,
+   "high": 268.345,
+   "low": 265.825,
+   "prev_close": 266.81
   }
  ],
  "sectors": [
   {
    "symbol": "XLK",
    "name": "Technology",
-   "price": 168.27,
-   "change": 2.79,
-   "pct": 1.69,
-   "open": 164.92,
-   "high": 168.39,
-   "low": 164.3,
-   "prev_close": 165.48
+   "price": 168.59,
+   "change": 0.32,
+   "pct": 0.19,
+   "open": 168.84,
+   "high": 169.67,
+   "low": 167.08,
+   "prev_close": 168.27
   },
   {
    "symbol": "XLC",
    "name": "Communication",
-   "price": 113.99,
-   "change": 2.87,
-   "pct": 2.58,
-   "open": 111.74,
-   "high": 114.05,
-   "low": 111.5,
-   "prev_close": 111.12
+   "price": 115.23,
+   "change": 1.24,
+   "pct": 1.09,
+   "open": 115.325,
+   "high": 116.335,
+   "low": 115.185,
+   "prev_close": 113.99
   },
   {
    "symbol": "XLY",
    "name": "Consumer Disc.",
-   "price": 117.67,
-   "change": 2.31,
-   "pct": 2.0,
-   "open": 115.64,
-   "high": 118.33,
-   "low": 115.304,
-   "prev_close": 115.36
+   "price": 117.54,
+   "change": -0.13,
+   "pct": -0.11,
+   "open": 118.1,
+   "high": 118.58,
+   "low": 117.365,
+   "prev_close": 117.67
   },
   {
    "symbol": "XLF",
    "name": "Financials",
-   "price": 54.91,
-   "change": 0.66,
-   "pct": 1.22,
-   "open": 54.42,
-   "high": 55.27,
-   "low": 54.38,
-   "prev_close": 54.25
+   "price": 54.95,
+   "change": 0.04,
+   "pct": 0.07,
+   "open": 54.79,
+   "high": 55.05,
+   "low": 54.635,
+   "prev_close": 54.91
   },
   {
    "symbol": "XLV",
    "name": "Health Care",
-   "price": 178.04,
-   "change": 0.24,
-   "pct": 0.14,
-   "open": 178.21,
-   "high": 179.33,
-   "low": 175.955,
-   "prev_close": 177.8
+   "price": 178.06,
+   "change": 0.02,
+   "pct": 0.01,
+   "open": 177.06,
+   "high": 178.4,
+   "low": 176.22,
+   "prev_close": 178.04
   },
   {
    "symbol": "XLI",
    "name": "Industrials",
-   "price": 165.98,
-   "change": 2.34,
-   "pct": 1.43,
-   "open": 163.93,
-   "high": 166.99,
-   "low": 163.71,
-   "prev_close": 163.64
+   "price": 166.75,
+   "change": 0.77,
+   "pct": 0.46,
+   "open": 165.82,
+   "high": 167.06,
+   "low": 165.8,
+   "prev_close": 165.98
   },
   {
    "symbol": "XLE",
    "name": "Energy",
-   "price": 60.05,
-   "change": 1.36,
-   "pct": 2.32,
-   "open": 59.22,
-   "high": 60.1764,
-   "low": 58.98,
-   "prev_close": 58.69
+   "price": 60.55,
+   "change": 0.5,
+   "pct": 0.83,
+   "open": 59.94,
+   "high": 60.69,
+   "low": 59.68,
+   "prev_close": 60.05
   },
   {
    "symbol": "XLP",
    "name": "Consumer Staples",
-   "price": 89.14,
-   "change": 1.12,
-   "pct": 1.27,
-   "open": 88.49,
-   "high": 89.835,
-   "low": 88.215,
-   "prev_close": 88.02
+   "price": 87.26,
+   "change": -1.88,
+   "pct": -2.11,
+   "open": 88.002,
+   "high": 88.28,
+   "low": 86.865,
+   "prev_close": 89.14
   },
   {
    "symbol": "XLU",
    "name": "Utilities",
-   "price": 42.97,
-   "change": 0.25,
-   "pct": 0.59,
-   "open": 42.8,
-   "high": 43.14,
-   "low": 42.62,
-   "prev_close": 42.72
+   "price": 42.84,
+   "change": -0.13,
+   "pct": -0.3,
+   "open": 42.61,
+   "high": 42.92,
+   "low": 42.46,
+   "prev_close": 42.97
   },
   {
    "symbol": "XLB",
    "name": "Materials",
-   "price": 48.96,
-   "change": 0.49,
-   "pct": 1.01,
-   "open": 48.5,
-   "high": 49.3,
-   "low": 48.33,
-   "prev_close": 48.47
+   "price": 48.85,
+   "change": -0.11,
+   "pct": -0.22,
+   "open": 48.54,
+   "high": 48.935,
+   "low": 48.455,
+   "prev_close": 48.96
   },
   {
    "symbol": "XLRE",
    "name": "Real Estate",
-   "price": 44.3,
-   "change": 0.09,
-   "pct": 0.2,
-   "open": 44.25,
-   "high": 44.825,
-   "low": 44.18,
-   "prev_close": 44.21
+   "price": 43.94,
+   "change": -0.36,
+   "pct": -0.81,
+   "open": 43.78,
+   "high": 44.11,
+   "low": 43.7,
+   "prev_close": 44.3
   }
  ],
  "watchlist": [
   {
    "symbol": "AAPL",
    "name": "AAPL",
-   "price": 337.76,
-   "change": 9.03,
-   "pct": 2.75,
-   "open": 331.72,
-   "high": 338.8,
-   "low": 326.33,
-   "prev_close": 328.73
+   "price": 342.01,
+   "change": 4.25,
+   "pct": 1.26,
+   "open": 336.195,
+   "high": 342.59,
+   "low": 336,
+   "prev_close": 337.76
   },
   {
    "symbol": "MSFT",
    "name": "MSFT",
-   "price": 452.15,
-   "change": 12.95,
-   "pct": 2.95,
-   "open": 445.22,
-   "high": 453.76,
-   "low": 441.78,
-   "prev_close": 439.2
+   "price": 458.76,
+   "change": 6.61,
+   "pct": 1.46,
+   "open": 460.55,
+   "high": 465.7395,
+   "low": 458.32,
+   "prev_close": 452.15
   },
   {
    "symbol": "NVDA",
    "name": "NVDA",
-   "price": 141.22,
-   "change": 3.45,
-   "pct": 2.5,
-   "open": 137.685,
-   "high": 141.715,
-   "low": 134.57,
-   "prev_close": 137.77
+   "price": 141.44,
+   "change": 0.22,
+   "pct": 0.16,
+   "open": 145.02,
+   "high": 145.93,
+   "low": 140.19,
+   "prev_close": 141.22
   },
   {
    "symbol": "AMZN",
    "name": "AMZN",
-   "price": 264.38,
-   "change": 4.95,
-   "pct": 1.91,
-   "open": 260.9,
-   "high": 266.705,
-   "low": 258.8901,
-   "prev_close": 259.43
+   "price": 269.62,
+   "change": 5.24,
+   "pct": 1.98,
+   "open": 267.86,
+   "high": 270.2,
+   "low": 267.0301,
+   "prev_close": 264.38
   },
   {
    "symbol": "GOOGL",
    "name": "GOOGL",
-   "price": 282.49,
-   "change": 2.57,
-   "pct": 0.92,
-   "open": 279.32,
-   "high": 283.2695,
-   "low": 276.03,
-   "prev_close": 279.92
+   "price": 290.16,
+   "change": 7.67,
+   "pct": 2.72,
+   "open": 294.525,
+   "high": 296.69,
+   "low": 288.48,
+   "prev_close": 282.49
   },
   {
    "symbol": "META",
    "name": "META",
-   "price": 712.46,
-   "change": 8.66,
-   "pct": 1.23,
-   "open": 710.755,
-   "high": 716.38,
-   "low": 706.7015,
-   "prev_close": 703.8
+   "price": 722.49,
+   "change": 10.03,
+   "pct": 1.41,
+   "open": 725.08,
+   "high": 735.88,
+   "low": 721.45,
+   "prev_close": 712.46
   },
   {
    "symbol": "TSLA",
    "name": "TSLA",
-   "price": 393.33,
-   "change": 17.3,
-   "pct": 4.6,
-   "open": 375.495,
-   "high": 393.82,
-   "low": 374.591,
-   "prev_close": 376.03
+   "price": 391.54,
+   "change": -1.79,
+   "pct": -0.46,
+   "open": 401.605,
+   "high": 406.2,
+   "low": 391.31,
+   "prev_close": 393.33
   },
   {
    "symbol": "JPM",
    "name": "JPM",
-   "price": 304.23,
-   "change": 3.33,
-   "pct": 1.11,
-   "open": 303.58,
-   "high": 306.6399,
-   "low": 301.719,
-   "prev_close": 300.9
+   "price": 305.93,
+   "change": 1.7,
+   "pct": 0.56,
+   "open": 305,
+   "high": 306.72,
+   "low": 303.54,
+   "prev_close": 304.23
   },
   {
    "symbol": "WMT",
    "name": "WMT",
-   "price": 121.78,
-   "change": 1.66,
-   "pct": 1.38,
-   "open": 121.365,
-   "high": 122.77,
-   "low": 120.375,
-   "prev_close": 120.12
+   "price": 121.66,
+   "change": -0.12,
+   "pct": -0.1,
+   "open": 121.635,
+   "high": 122.19,
+   "low": 119.6,
+   "prev_close": 121.78
   },
   {
    "symbol": "UPS",
    "name": "UPS",
-   "price": 109.9,
-   "change": 0.74,
-   "pct": 0.68,
-   "open": 109.99,
-   "high": 111.205,
-   "low": 109.61,
-   "prev_close": 109.16
+   "price": 112.34,
+   "change": 2.44,
+   "pct": 2.22,
+   "open": 109.9,
+   "high": 112.39,
+   "low": 109.475,
+   "prev_close": 109.9
   }
  ],
  "news": [
   {
-   "headline": "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-   "time": "2026-12-18T23:14:06+00:00",
+   "headline": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
+   "time": "2026-12-22T00:42:20+00:00",
    "related": [],
    "tone": "neutral",
    "topics": []
   },
   {
-   "headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters",
+   "headline": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
-   "time": "2026-12-18T21:33:27+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
+   "time": "2026-12-21T23:37:30+00:00",
    "related": [],
    "tone": "neutral",
-   "topics": [
-    "Energy"
-   ]
+   "topics": []
   },
   {
-   "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+   "headline": "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+   "time": "2026-12-21T23:25:01+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": []
+  },
+  {
+   "headline": "Wall Street and oil gain as investors eye AI, inflation risks - Reuters",
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-   "time": "2026-12-18T20:23:40+00:00",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+   "time": "2026-12-21T23:16:37+00:00",
    "related": [],
    "tone": "positive",
-   "topics": [
-    "Energy"
-   ]
-  },
-  {
-   "headline": "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0NPMmlhXzN1blpDMVBvQmtaN0k1RTRrX3VNQzBsazd6b045X0VzcGxNalB4UjcyeWJ6TzNSbS11cWJaRkI1cDNOZXJRcUwwNEsxY2VTUURieG1oVmZnX2tZODVPejVJNjdVOEZmM1lCM1FsNEJ0WjVPM01Yd3VUV1U5c0c4Sm9jM3kwblJTN2NvNGhpX3lWc3Z6emlMcG4xZU1XeVNmRFlPdmpnUFhaallLV1Mwc0ptTWNBS1dvQjRwYk92SHM0SA?oc=5",
-   "time": "2026-12-18T20:04:18+00:00",
-   "related": [],
-   "tone": "neutral",
-   "topics": []
-  },
-  {
-   "headline": "Another hot IPO is fast-tracked into the Nasdaq 100 \u2014 plus, Micron moves up the AI food chain",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-   "time": "2026-12-18T19:31:31+00:00",
-   "related": [],
-   "tone": "neutral",
-   "topics": [
-    "AI",
-    "Deals"
-   ]
-  },
-  {
-   "headline": "Bank stocks show signs off life after a bruising sell-off. What happened \u2014 and what's next",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/18/bank-stocks-show-signs-of-life-after-a-bruising-sell-off-what-happened-and-whats-next.html",
-   "time": "2026-12-18T18:57:20+00:00",
-   "related": [],
-   "tone": "neutral",
-   "topics": []
-  },
-  {
-   "headline": "Iran's economy is under siege, but resisting collapse - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
-   "time": "2026-12-18T18:22:31+00:00",
-   "related": [],
-   "tone": "neutral",
-   "topics": []
-  },
-  {
-   "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
-   "time": "2026-12-18T18:15:23+00:00",
-   "related": [],
-   "tone": "negative",
-   "topics": [
-    "Trade"
-   ]
-  },
-  {
-   "headline": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5",
-   "time": "2026-12-18T18:11:49+00:00",
-   "related": [],
-   "tone": "neutral",
-   "topics": [
-    "Trade"
-   ]
-  },
-  {
-   "headline": "\u2018Avengers: Doomsday\u2019 is getting rough reviews. Here\u2019s why it's not hurting opening weekend",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-   "time": "2026-12-18T17:34:21+00:00",
-   "related": [],
-   "tone": "positive",
-   "topics": []
-  },
-  {
-   "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
-   "time": "2026-12-18T17:33:43+00:00",
-   "related": [],
-   "tone": "neutral",
-   "topics": []
-  },
-  {
-   "headline": "Notable deaths of 2026 - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yUW5xcVV3THY0dG9xLVZwR0ZQaXBlV0U1Mm1wY2VVaHBYQktNU2xHdzhWRWpKZ0I3dXFNMHFFX3UtRDBDTmhJc1dTM1VwTFRsLU1OelFKcElpbjAzdXhJZndNSC1OZmxMc3J6SHkta29nZw?oc=5",
-   "time": "2026-12-18T17:15:41+00:00",
-   "related": [],
-   "tone": "neutral",
-   "topics": []
-  },
-  {
-   "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "time": "2026-12-18T17:09:50+00:00",
-   "related": [],
-   "tone": "negative",
-   "topics": [
-    "AI",
-    "Trade"
-   ]
-  },
-  {
-   "headline": "We're buying again in a market still oversold even after Thursday's incredible rally",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
-   "time": "2026-12-18T16:59:15+00:00",
-   "related": [],
-   "tone": "positive",
-   "topics": []
-  },
-  {
-   "headline": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdEODdsME54c1ZFTWpIZnZTRGg0OFM1bTZfczYzN1JNQ2xpOXRWVlQ5REFOOTV1b2tqeW5kMFVIcWdZUkJfdWU3THNQal9MODZ6S0JkMVlKQmxXM2wybmhlTWZGdHNYQVNSWFBJc2pmdENGVl9McHhkWk1BaVQ5S2pxRGlBZldmZWsxWU5FcTJoSW5lQy04OGxHcnZHemdjVUk1SlE1QmRRUG9XRXo3MFY2Zw?oc=5",
-   "time": "2026-12-18T16:36:29+00:00",
-   "related": [],
-   "tone": "neutral",
-   "topics": []
-  },
-  {
-   "headline": "Mauritius PM says roadmap agreed for Chagos solution within two months - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ0FCRlE0WHJIU25JREl0Ny1PazBiRkRURG9oTl9XbXhFbVB2c3ktYkx0QTFFbTQ1eWlqd2NSdGdMRzhPRXdMMWRpT2pfLWI3aEFXVUlGYlpfRkR6R0dLZ21Fa19sQTBoYy1EM1JRMlk1c3pZUWQxQWVGN2lXallRdUZScnJzTndMZTluYTFUVnI2RWZLbHR6YUtqU2twQzU1MVJLSXV3Y3JWNVRhbHFpcg?oc=5",
-   "time": "2026-12-18T16:08:21+00:00",
-   "related": [],
-   "tone": "neutral",
-   "topics": []
-  },
-  {
-   "headline": "Google launches Gemini Helium AI model that can cut coding costs",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-   "time": "2026-12-18T16:02:11+00:00",
-   "related": [],
-   "tone": "negative",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "headline": "In Lebanon, Hezbollah unrest casts shadow over festive season - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUtMN2pHTVotYVRUOVlWM19WaG12TkNvUTZjeE9oRFBlSDRuV0diR1dKOWtxYWtzVjJGU0tQc1JEaEJsNk93dE9OZWN0VjNFajNPdGlGZ1BDQ3FJbU5Ec1VPNjBhR2IxWGZxOFJWOWJSQ0RhU1lTbEpsRGxtd3pzc1gyTE0zZElyMFk4dFdENWl1T1BUMVl2S2JWZUxfVG95bnI4YlRwZUtqbXBoaHdiMg?oc=5",
-   "time": "2026-12-18T15:04:46+00:00",
-   "related": [],
-   "tone": "neutral",
-   "topics": []
-  },
-  {
-   "headline": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "time": "2026-12-18T15:02:49+00:00",
-   "related": [],
-   "tone": "neutral",
-   "topics": [
-    "Fed and rates"
-   ]
-  },
-  {
-   "headline": "CNBC Sport: Inside the intensive training NFL players endure \u2014 for second careers in broadcasting",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
-   "time": "2026-12-18T14:38:46+00:00",
-   "related": [],
-   "tone": "neutral",
-   "topics": []
-  },
-  {
-   "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "time": "2026-12-18T14:32:22+00:00",
-   "related": [],
-   "tone": "neutral",
    "topics": [
     "Fed and rates",
+    "AI",
+    "Energy"
+   ]
+  },
+  {
+   "headline": "UN Security Council recommends insider for caretaker leader after deadlock - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTBELUZON29EajlKdjlrMkxwY3AtVkstOGZ0dWRuMWZfaFkwQWkyejMySndVVGxLSDJZc3FNYXpIb093M3JBUGYwU1BzTVJzdk90ZjFYMHhIUlRYQ09qZDFhbExiYVRZNFExcWFwR1U5R3hZWEU2LVdhLUpzNFhFZThlSUZ6U0dLdTFmVG5Jd1AtZGdZUmJ1M3ZEbjA0Uzc2RUpGMWxvbDRFMF9PR1Y0WHVTTVVydU15Y0E?oc=5",
+   "time": "2026-12-21T22:16:27+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": []
+  },
+  {
+   "headline": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHl6OUxXQXF0ak50NURYUFlmY0cyM3poX2puTjBOSHBDLVdhc29nalptZVREcklCcTFZZGZHNzBpbnMxWk83dW94R2RQNEEtNDBkaTlva2ZCN3lpZmE0S3loWW5hSDdqSHEtM29FZUh1RTI2WnUwd0dLbEJ4VFFpY3lTbW9MLWpSaDZFNEhSSWxBNHdtd3Q5VDh1ekhxMUdZSW1iYVNQeFVyam9IN09Wcms1QQ?oc=5",
+   "time": "2026-12-21T21:55:49+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": []
+  },
+  {
+   "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "time": "2026-12-21T21:13:10+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": []
+  },
+  {
+   "headline": "Citi confirms sale of frozen Russian shares including Lukoil after US approvals - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQWJMODBoTmd3VkJqR2g0SXBPQ2t0c0VoZDBNeUcxT25oRkpheUR4bE44SDBrT2lkalNjdHVxSDkyZ2RhRDlCeHNpV1loTFRMX2kyZy11RWNtVVFRMnV6QlF3SDBZLUNneXpGZFByVzZZa0VNcF9BczhocEFRSFJPNG5lcEY1cU9WbUg2amVpTHRqLUNkd3hiYVVRbExVWnpvSEdXQlNxSTcxWk5YQ1VKRC1YTFBYLTBFUGVWRlA5NEUwUEZEVjdfZQ?oc=5",
+   "time": "2026-12-21T21:05:27+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": []
+  },
+  {
+   "headline": "US Olympian seeks $3.3 million, alleging wrongful prosecution in Reflecting Pool case - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObVcyRjJkdlVIb2RRM0xnNXZndjNOdzZWazJLUUh2bU9LbzlXd3FKek5TVXg5ZlNTOGUtcGVjMjAtLUVCWHhPLUVxTW5KaTNJeTh3c09kc05IOG12NU1zZkNIRkcwQksyVW55U19GWWZJNElDMDBrNlg0ZmE4cTVVUWhHWEZOcHctdUhXNFpyWldxbzFVOU1oQldWNWtWT29CVEtxV3dIY0xlakhWcUlRU256eV9SaDNuVU03aUtkQTlwYkVFT2tKSE5DSjg?oc=5",
+   "time": "2026-12-21T20:28:14+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": []
+  },
+  {
+   "headline": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+   "time": "2026-12-21T20:26:06+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": [
+    "Energy"
+   ]
+  },
+  {
+   "headline": "US House adopts ban on prediction markets for war and terrorism - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRU12Q25wZkFJWVZfMEJKczlRR2JyRGtULXRCczZXLXNXaHNvaGNKWk5lTmJuaHBMd2p6a3FmNHk1eGY2bGZ3bmpsMFMySGNlWTdxeFNhbUhJRi12Ri1EaWZzTjlKbHd3anA3WTdnbGJNOXVrbkhLWU1nQTVOTnBmX0VWUm1JcUhmZkFZdFpkSmpia1JiR1U4WDNucG9ld3dYVDlMZXI0dFU?oc=5",
+   "time": "2026-12-21T20:19:30+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": []
+  },
+  {
+   "headline": "US lender Capital One to buy Cars.com in $993 million auto-finance push - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VxZ0xxd0RsTkN4NERYQTBHUVhwRHRMRUFzcmhHSkRYQ3FHa2dyRVRCWDg0dVczbmxuSGhwTHJMN2tEcXlmMEFvLXZDRWt2LXJZNmhCLXBhZnY4SFlpSGI1UDJid3hkQmp3dC1jX3dOanMyNEl4TGlWc0hYZEtfdXZMelFGczh4cDIzcUpodWJodWVoMkFZaUNmWVppS21kcUotTDdNQkJKMklhd1gxaUwydngtNXA0RHhz?oc=5",
+   "time": "2026-12-21T20:19:03+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": []
+  },
+  {
+   "headline": "The market looks to make it four in a row \u2014 plus, Amazon lets an outside AI agent in",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+   "time": "2026-12-21T20:03:45+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": [
     "AI"
    ]
   },
   {
-   "headline": "Inside Wealth: Family offices butt heads as they try to boost headcount",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
-   "time": "2026-12-18T14:21:08+00:00",
+   "headline": "Macron suggests new multinational mission in Lebanon after UNIFIL withdrawal - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkpUWW9OSTFvaWJnNHFGY3F3MGRMa0FfUFhmLUNxWEpwTlRrdEtPcm9takxqV2xjbWQ2LWVCTkNPMXVlM3pJTUN0ZEVGVHRRbmY4NTJFS1dBRjB2SHJkdW9Rc0JyRlBmMFJzMTVsTTRaRzZSNWxTS0JTVFcwbDRobGJHZTFmeGdnMjFQNWFVWkR6aGI2anVvR01QVW1EMUdoSFR3NzN6d2NzeFdUTDZuREFoQWw?oc=5",
+   "time": "2026-12-21T19:57:10+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": []
+  },
+  {
+   "headline": "Anthropic launches Claude 5.6 models with tighter safeguards - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
+   "time": "2026-12-21T19:39:43+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": []
+  },
+  {
+   "headline": "Boeing sees GE engine issue fix as key to 777X certification - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDcwUHctM0R3eW1xNjhoZE5wMWdzOVlacmR4R1B3WkNLXzAwamJDWFZyZ0xTNTc3QXI1ZFNWNzRnZTAzT1h4SXdEZ1dHOFc1ckxqY3VybnZpaWNjNDh2YWE3ZWFxeExrcDBWSWhsSlc5VVdvM3packhWbUU5QW9VSklFS0R3bDd0bVg4ZU52OGZvaG14UTBPcWoyM0NZVzRnM2FCaXlxNXFkU1N5Mzg0RjJjTzJhWXU0b1hkNA?oc=5",
+   "time": "2026-12-21T18:25:48+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": []
+  },
+  {
+   "headline": "Mineralys wins US approval for uncontrolled high blood pressure drug - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZl93ajlDcWdpNG1fcW9GRnJETW9lMVFzeXNVTTBxa2NJVUtCNENWaEs4QldKYU5YOGVHNjhNQXlDYmIydXdTaS1WQ0dWcW1OWmlydkpQdHNPeV9lM0lZZGpaVVFKRzRuOWV2a2J1UDJOUF9JSldOTWtKWEtXR2pCOHRlOHJ2Qno4blV0dC1vNVY5TG96WjUzNHBuOGdfMFZBd1J4d3A5dC10Y0tNa0FRcGR2NDZJdlc3T0E?oc=5",
+   "time": "2026-12-21T18:14:48+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": []
+  },
+  {
+   "headline": "FTSE 100 climbs on defence, energy share gains - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUU53aDVtaGxlQzliQnhtVTM0TzZCQ2JNTUFFS2IyZkFpMTBtWTJxNlAzcFRWZzZRU1dhZEJiYXpndFBKczNQUzZWblduX09EQ08wVURkdWxzZ0g3NnhIZlVCd1d1U1Foek5jMG9tRGlNMHpiNUZZdEllS1I3bGtvLWJsU1p0QWZiQ2JMaVNYTjVTZVZnN1JhdGRaejg?oc=5",
+   "time": "2026-12-21T17:32:29+00:00",
+   "related": [],
+   "tone": "positive",
+   "topics": [
+    "Energy"
+   ]
+  },
+  {
+   "headline": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz?oc=5",
+   "time": "2026-12-21T17:19:01+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": []
+  },
+  {
+   "headline": "Investors sue Australian data centre developer NextDC over 42% share price crash - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON3JlaHVJczRJQldqczN2VkhHRXU5MXBnUEExTlNLdEF1dlpzaWtwS1hQdF9qNFIxTlZaZkJySXBfem9tUzhCOXdVRDJFeThzOG1TQnlmVXRxdU9hTU1YRkctQjltWkZ2anZiTFRqNGlKN2psMkxfOFVVeloxZkFoT2ZJM1ZYWHhHYjlmVnczdHJJZ0JaVS1SNXM1UFBmbXAyR3NEd2VXYTlxVlpsWkV3dHkxMEFFcGowNHVBM2w5dGh5dEh2c3MwUmIwTGo?oc=5",
+   "time": "2026-12-21T17:03:53+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": []
+  },
+  {
+   "headline": "Another record wave of borrowing could shake global markets in 2027 - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGZuNURSOF9IbFVuU3Y0bmZEZ3U2eXRrazJsdDBLNWJXRTZRWWFQdHZYVU1UWEVXSHAza08wUEVudTBYMkVTVW5mU2N3MmM0cVBlNFp4Q1ItSnlGNTlwVWxERFJaaURsMDYyTkxieF9HSEpHTFl2UGJWd0xwNHZNWXV5MURZV1hvVnpzOWZLWXBxcmptUHpCZDhYcWxfdHh5Rk01alp2RjFZd3hZTnFSekhYekM?oc=5",
+   "time": "2026-12-21T17:02:49+00:00",
    "related": [],
    "tone": "positive",
    "topics": []
   },
   {
-   "headline": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+   "headline": "Jim Cramer's list of stocks to buy \u2014 and names to trim \u2014 right now",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
-   "time": "2026-12-18T14:16:19+00:00",
+   "url": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-list-of-stocks-to-buy-and-names-to-trim-right-now.html",
+   "time": "2026-12-21T16:41:33+00:00",
    "related": [],
-   "tone": "positive",
-   "topics": [
-    "AI",
-    "Trade"
-   ]
+   "tone": "neutral",
+   "topics": []
   },
   {
-   "headline": "Our top 10 things to watch in the stock market Friday",
+   "headline": "Why has accountability for Beirut's 2020 port explosion remained elusive? - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZl9JcmJMeGFCdUc4WXpodHRzM19KYXJhODlZMkFwZGJEUUNLdENTMUhxQ3FXcExvTnRudGZzNWo0ZU91b2dkQW81RlYwWHJoUS1hTHRFSkdXREY3bnVyemwxRS16UHl6U2Z1enk3LW5pOWVEaEc5VkRKZjNPODBnWWhGU2d6OFlXZC1SMThtNjl4RWhnclV6emhkM2VQRGYzT3NXWlRoeUFGbGVtWEFEdkp3OXJxb3RwQjJPQzRn?oc=5",
+   "time": "2026-12-21T16:24:11+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": []
+  },
+  {
+   "headline": "We're buying more shares of our other 2 financial stocks",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html",
-   "time": "2026-12-18T14:02:18+00:00",
+   "url": "https://www.cnbc.com/investingclub/2026/12/21/were-buying-more-shares-of-our-other-2-financial-stocks.html",
+   "time": "2026-12-21T16:15:14+00:00",
+   "related": [],
+   "tone": "neutral",
+   "topics": []
+  },
+  {
+   "headline": "Here's why Jim Cramer sees a buying opportunity as Micron shares slide",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html",
+   "time": "2026-12-21T16:08:43+00:00",
    "related": [],
    "tone": "neutral",
    "topics": [
     "Earnings"
    ]
-  },
-  {
-   "headline": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMG5HZ0xGb01SamxDYW1aR3dpb2l4LVZaRmJoQXI2aHNwc3EyOGtXdHkzcXRjNHg0ME41UmJKUXZ1WW52YjJDeHJfQnJfREJDM09fWTE2akZSbWFYUGpRMWdpbi1UbG1hWExPZzJhWk44Rlpud0NIc09kRWdtYzRSaHl6dnFxbXdsVks2aGxHcm96eS1HSi1sSlg1dDBidm5SQlg1SmlQUW41WTJRLUc1MG5EX3ctVlpoSjdoXzd2T3Z5LUhRRlFBWlMyWUhQQ0pC?oc=5",
-   "time": "2026-12-18T13:54:10+00:00",
-   "related": [],
-   "tone": "neutral",
-   "topics": []
   }
  ],
  "errors": [],
- "generated_at": "2026-12-19T00:52:18+00:00",
- "brief": "Markets: S&P 500 +1.15%, Nasdaq 100 +1.57%, Dow 30 +1.04%, Russell 2000 +0.71%. Best sector: Communication +2.58%. Worst: Health Care +0.14%. Biggest watchlist move: TSLA +4.60%. Headline tone: 5 positive, 3 negative, 17 neutral.",
+ "generated_at": "2026-12-22T02:51:21+00:00",
+ "brief": "Markets: S&P 500 +0.56%, Nasdaq 100 +0.01%, Dow 30 +0.41%, Russell 2000 +0.29%. Best sector: Communication +1.09%. Worst: Consumer Staples -2.11%. Biggest watchlist move: GOOGL +2.72%. Headline tone: 3 positive, 0 negative, 22 neutral.",
  "ai_summary": null,
  "webhooks_sent": []
 }
